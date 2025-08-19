@@ -1,0 +1,6 @@
+C:\Users\CENA\source\repos\DVLD.Classes\bin\Debug\DVLD.Classes.dll
+C:\Users\CENA\source\repos\DVLD.Classes\bin\Debug\DVLD.Classes.pdb
+C:\Users\CENA\source\repos\DVLD.Classes\obj\Debug\DVLD.Classes.csproj.AssemblyReference.cache
+C:\Users\CENA\source\repos\DVLD.Classes\obj\Debug\DVLD.Classes.csproj.CoreCompileInputs.cache
+C:\Users\CENA\source\repos\DVLD.Classes\obj\Debug\DVLD.Classes.dll
+C:\Users\CENA\source\repos\DVLD.Classes\obj\Debug\DVLD.Classes.pdb
